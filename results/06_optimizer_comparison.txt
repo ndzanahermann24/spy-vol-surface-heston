@@ -1,0 +1,9 @@
+A. Heston calibration, same starting point (pricer calls include finite-difference gradient evaluations)
+method                                            RMSE         cost  pricer calls    time  stop reason / kappa
+least_squares TRF (project)                      0.661 3.212842e-03            96    6.1s  `xtol` termination condition is satisfied. | kappa=20.00
+L-BFGS-B, default settings                       1.635 1.964678e-02            96    6.3s  CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | kappa=2.00
+L-BFGS-B, loss x 1e6 + tight tolerances          0.661 3.212842e-03          2160  132.7s  ABNORMAL:  | kappa=20.00
+
+B. SVI calibration on noisy synthetic data (SVI of maturity 1 + 0.2 vol point of noise)
+L-BFGS-B (project: loss x 1e6, tight tolerances): cost 1.951551e-07 | 68 iterations, 756 loss evaluations | 'ABNORMAL: ' | params [ 0.       0.03675 -0.85238 -0.03414  0.06439]
+least_squares TRF, default settings              : cost 1.951553e-07 | 72 residual evaluations | status 1 | params [ 0.       0.03675 -0.85238 -0.03414  0.06439]

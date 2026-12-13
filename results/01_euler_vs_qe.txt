@@ -1,0 +1,18 @@
+Parameters: {'v0': 0.01836, 'kappa': 20.0, 'theta': 0.03459, 'sigma_v': 2.43921, 'rho': -0.6394}
+Feller quantity 2*kappa*theta - sigma_v^2 = -4.566  (violated if < 0)
+Mean-reversion half-life ln2/kappa = 12.6 days; maturity = 32 days
+Semi-closed-form ATM call price = 13.4735
+
+scheme                    steps   MC price   95% CI  MC - exact   time
+Euler (full truncation)      50    15.3884   0.0808     +1.9149   0.5s
+Euler (full truncation)     100    15.0366   0.0787     +1.5632   1.0s
+Euler (full truncation)     300    14.6716   0.0762     +1.1981   2.9s
+Euler (full truncation)     800    14.3512   0.0746     +0.8777   7.7s
+Euler (full truncation)    2000    14.1398   0.0736     +0.6663  19.6s
+Euler (full truncation)    5000    14.0500   0.0730     +0.5765  48.8s
+QE (Andersen)                20    13.4422   0.0697     -0.0313   0.4s
+QE (Andersen)                50    13.5011   0.0701     +0.0276   0.9s
+QE (Andersen)               100    13.5129   0.0701     +0.0394   1.9s
+QE (Andersen)               200    13.5029   0.0701     +0.0294   3.7s
+
+figure saved: figures/euler_vs_qe.png

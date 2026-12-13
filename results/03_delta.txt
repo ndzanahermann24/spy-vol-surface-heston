@@ -1,0 +1,21 @@
+A. Method check on a PLAIN call (central difference, +/-1 % of spot, same random numbers)
+   bs     : finite-difference Monte Carlo = 0.5334 | exact = 0.5339
+   heston : finite-difference Monte Carlo = 0.6573 | exact = 0.6623
+
+B. 90 % down-and-out call: strike 765.61, barrier 689.05 (fixed), matched BS vol 13.76%
+   spot -2% (  750.30): Heston   5.2485 | BS   6.8180
+   spot -1% (  757.95): Heston   8.8177 | BS   9.7929
+   spot +0% (  765.61): Heston  13.4629 | BS  13.5062
+   spot +1% (  773.27): Heston  18.8909 | BS  17.9612
+   spot +2% (  780.92): Heston  24.8614 | BS  23.1177
+   Delta with a +/-1% bump: Heston 0.6579 | BS 0.5334   [(P+ - P-) / (2 x 7.656)]
+   Delta with a +/-2% bump: Heston 0.6404 | BS 0.5322   [(P+ - P-) / (2 x 15.312)]
+
+C. One plain call (strike = spot), four Deltas
+   (1) Black-Scholes, volatility frozen at 13.76%: 0.5339
+   (2) market smile (SVI) moving with the spot: 0.6072   [vol of this strike: 13.095% at spot -1 %, 14.387% at +1 %]
+   (3) Heston, initial variance held fixed: 0.6623   [vol of this strike: 12.725% at spot -1 %, 14.876% at +1 %]
+       decomposition: delta_BS 0.5339 + Vega x dsigma/dS +0.1264 = 0.6604
+   (4) Heston minimum-variance delta (variance falls on average when the spot rises, rho < 0): 0.4229   [dC/dv0 = 117.5, correction -0.2394]
+
+figure saved: figures/delta_price_vs_spot.png

@@ -1,0 +1,6 @@
+Prices generated with q = 0, implied vols recovered with q = 0.9905%
+   NaN produced                     : 0
+   mean shift of the implied vols   : +0.63 vol points
+   shift at the money               : +0.39 vol points
+   largest shift (strike 690)      : +1.79 vol points
+   shift of the no-arbitrage floor  : 0.665 $ (S (1 - e^(-qT)))

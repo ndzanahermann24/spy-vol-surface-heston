@@ -1,0 +1,51 @@
+{
+  "_comment": "Values transcribed from the printed outputs of notebook.ipynb (snapshot of 2026-09-28). The notebook does not print r: it was recovered from the printed forward phi(-i) = S exp((r-q)T) = 767.6710822445505 (4.057 %, three decimals). Heston and SVI parameters are the notebook values printed with 4 to 5 decimals.",
+  "snapshot": {
+    "underlying": "SPY",
+    "date": "2026-09-28",
+    "maturity_1": "2026-10-30",
+    "days_1": 32,
+    "maturity_2": "2026-11-30",
+    "days_2": 63
+  },
+  "market": {
+    "spot": 765.6099853515625,
+    "r": 0.04057,
+    "q": 0.009905
+  },
+  "svi_maturity_1": {
+    "a": 0.0,
+    "b": 0.03583,
+    "rho": -0.8374,
+    "m": -0.0308,
+    "sigma": 0.0633
+  },
+  "svi_maturity_2": {
+    "a": 0.0,
+    "b": 0.04113,
+    "rho": -0.6515,
+    "m": 0.0126,
+    "sigma": 0.0737
+  },
+  "heston_single_maturity": {
+    "v0": 0.01836,
+    "kappa": 20.0,
+    "theta": 0.03459,
+    "sigma_v": 2.43921,
+    "rho": -0.6394
+  },
+  "heston_joint": {
+    "v0": 0.02243,
+    "kappa": 20.0,
+    "theta": 0.03102,
+    "sigma_v": 2.38451,
+    "rho": -0.64102
+  },
+  "notebook_market_atm_iv_note": "The notebook barrier cell used the market ATM implied vol (about 13.9 %, value recovered from its printed results, not printed itself) as the Black-Scholes volatility.",
+  "proxy_smile": {
+    "description": "Smoothed smile reconstructed from the fitted SVI of maturity 1 on strikes 690..835 (step 1) and 840, used only by experiments 04 and 06 (the raw option chain is not stored in the repository).",
+    "strike_min": 690.0,
+    "strike_max_dense": 835.0,
+    "strike_extra": 840.0
+  }
+}

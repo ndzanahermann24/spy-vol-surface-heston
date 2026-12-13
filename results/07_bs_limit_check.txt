@@ -1,0 +1,8 @@
+plain call: Heston-QE (sigma_v = 0.02) = 13.473 | BS Monte Carlo = 13.513 | BS closed form = 13.473   [20s]
+
+Barrier discount (800 monitoring dates, 300,000 paths each)
+ barrier |   Heston-QE (sigma_v=0.02) |       BS Monte Carlo | BS exact (continuous)
+     90% |     0.0000 +/- 0.0000 |   0.0000 +/- 0.0000 |                0.0000
+     95% |     0.0573 +/- 0.0038 |   0.0546 +/- 0.0036 |                0.0614
+     97% |     0.9028 +/- 0.0168 |   0.8816 +/- 0.0165 |                0.9704
+     99% |     6.2654 +/- 0.0473 |   6.2363 +/- 0.0474 |                6.6652

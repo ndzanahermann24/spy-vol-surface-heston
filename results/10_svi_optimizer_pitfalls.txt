@@ -1,0 +1,11 @@
+True parameters: {'a': -0.0008, 'b': 0.036, 'rho': -0.8, 'm': -0.03, 'sigma': 0.06} | minimum total variance: 0.000496 (> 0)
+
+A. Optimizer scaling (parameters a, b, rho, m, sigma)
+   naive L-BFGS-B (no scaling, default tolerances): 17 iterations | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+      parameters [ 0.       0.02446 -0.50104  0.0113   0.01706] | RMSE 1.130 vol points  (rho stays near its start, -0.5)
+   project (loss x 1e6, tight tolerances)        : parameters [ 0.       0.02994 -0.91011 -0.02708  0.04149] | RMSE 0.241 vol points
+
+B. Lower bound on a
+   a >= +0.00: a = +0.00000 | b = 0.02994 | rho = -0.9101 | m = -0.0271 | sigma = 0.0415 | w_min = 0.000515 | RMSE 0.241 vol points
+   a >= -0.01: a = -0.00121 | b = 0.03892 | rho = -0.7634 | m = -0.0323 | sigma = 0.0677 | w_min = 0.000491 | RMSE 0.176 vol points
+   (true: a = -0.0008, b = 0.036, rho = -0.80, m = -0.03, sigma = 0.06; noise injected = 0.2 vol point)

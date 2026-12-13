@@ -1,0 +1,8 @@
+scenario                                        K/S=0.90  K/S=0.95  K/S=1.00  K/S=1.05  K/S=1.10   (implied vols in %)
+rho = 0, sigma_v ~ 0 (Black-Scholes limit)         15.00     15.00     15.00     15.00     15.00
+rho = 0, sigma_v = 0.8                             18.02     15.56     13.75     15.19     17.34
+rho = -0.7, sigma_v = 0.8                          21.55     18.16     13.85     10.80     11.48
+rho = -0.7, sigma_v = 0.2                          17.15     16.07     14.96     13.86     12.87
+rho = +0.7, sigma_v = 0.8                          11.98     10.96     13.49     17.75     20.83
+
+figure saved: figures/heston_parameter_effects.png

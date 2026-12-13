@@ -1,0 +1,30 @@
+A. Free calibration on the smoothed smile (147 strikes, 33s)
+    {'v0': 0.02452, 'kappa': 20.0, 'theta': 0.0289, 'sigma_v': 2.23989, 'rho': -0.64344} | vega-weighted RMSE = 0.661 vol points
+    on a bound: ['kappa'] | Feller quantity: -3.861
+    notebook (real smile): v0=0.01836 kappa=20 theta=0.03459 sigma_v=2.43921 rho=-0.6394, RMSE 0.666
+
+B. Profile in kappa (kappa imposed, 4 other parameters re-calibrated)
+ kappa    RMSE       v0    theta  sigma_v     rho  avg vol   ATM IV half-life (d)
+   0.5   0.741  0.00496  1.00000    1.602  -0.691   16.26%   13.92%         506.0
+     1   0.738  0.00088  0.60255    1.749  -0.691   16.28%   13.92%         253.0
+     2   0.733  0.00173  0.30127    1.765  -0.688   16.28%   13.92%         126.5
+     5   0.719  0.00429  0.12133    1.825  -0.679   16.30%   13.91%          50.6
+    10   0.698  0.00934  0.06120    1.949  -0.665   16.33%   13.89%          25.3
+    20   0.661  0.02452  0.02890    2.240  -0.643   16.38%   13.87%          12.6
+    40   0.619  0.08282  0.00582    2.984  -0.617   16.47%   13.85%           6.3
+    80   0.605  0.19170  0.00010    5.504  -0.611   16.55%   13.86%           3.2
+
+C. Barrier discount and plain-call Delta for several kappa (300,000 paths, 400 monitoring dates)
+ kappa   RMSE  ATM IV  vanilla  Delta |        disc 97%        disc 95%        disc 92%        disc 90%
+     2  0.733  13.92%   13.610  0.666 |    2.194+/-0.033    0.832+/-0.021    0.210+/-0.011    0.085+/-0.007
+     5  0.719  13.91%   13.600  0.665 |    2.145+/-0.032    0.801+/-0.021    0.200+/-0.011    0.079+/-0.007
+    10  0.698  13.89%   13.587  0.663 |    2.121+/-0.032    0.791+/-0.020    0.197+/-0.010    0.076+/-0.007
+    20  0.661  13.87%   13.568  0.661 |    2.023+/-0.030    0.718+/-0.019    0.169+/-0.009    0.062+/-0.006
+    40  0.619  13.85%   13.554  0.657 |    1.868+/-0.028    0.647+/-0.018    0.142+/-0.009    0.052+/-0.005
+
+Variation of the discount between kappa=40 and kappa=2 (relative to kappa=2):
+   barrier 97%: -15%
+   barrier 95%: -22%
+   barrier 92%: -32%
+   barrier 90%: -39%
+figure saved: figures/kappa_profile_model_risk.png

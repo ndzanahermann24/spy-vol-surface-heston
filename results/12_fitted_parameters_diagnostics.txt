@@ -1,0 +1,19 @@
+A. Geometry of the fitted SVI curves
+   maturity 1 (32 d): right-wing slope b(1+rho) = 0.00583 | left-wing slope -b(1-rho) = -0.06583 | left/right = 11.3
+      minimum at k* = 0.0662 (K/S = 1.071), w_min = 0.001240 -> vol 11.89% | SVI vol at K = S: 13.67%
+   maturity 2 (63 d): right-wing slope b(1+rho) = 0.01433 | left-wing slope -b(1-rho) = -0.06793 | left/right = 4.7
+      minimum at k* = 0.0759 (K/S = 1.085), w_min = 0.002300 -> vol 11.54% | SVI vol at K = S: 14.44%
+
+B. Heston parameters of the notebook
+   single maturity: initial vol 13.55% | long-run vol 18.60% | expected average vol over 32 days 16.41%
+      Feller: 2 kappa theta = 1.384 vs sigma_v^2 = 5.950 -> -4.566 | mean-reversion half-life ln2/kappa = 12.6 days
+   joint (maturity 1 shown): initial vol 14.98% | long-run vol 17.61% | expected average vol over 32 days 16.42%
+      Feller: 2 kappa theta = 1.241 vs sigma_v^2 = 5.686 -> -4.445 | mean-reversion half-life ln2/kappa = 12.6 days
+
+C. At-the-money implied vol of the single-maturity Heston as sigma_v grows (other parameters fixed)
+   sigma_v = 0.05000: ATM implied vol = 16.41%
+   sigma_v = 0.50000: ATM implied vol = 16.27%
+   sigma_v = 1.00000: ATM implied vol = 15.81%
+   sigma_v = 1.50000: ATM implied vol = 15.14%
+   sigma_v = 2.00000: ATM implied vol = 14.40%
+   sigma_v = 2.43921: ATM implied vol = 13.76%
